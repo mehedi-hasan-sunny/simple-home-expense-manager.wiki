@@ -57,7 +57,7 @@
       ```
     
 12. Now connect your phone and run
-   ```
-    cordova run ios --device
-    cordova run android --device
-   ```
+     ```
+     cordova run ios --device
+     cordova run android --device
+     ```
