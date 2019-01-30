@@ -28,9 +28,9 @@
    `cordova create ionic-vue-cordova`
 
 9. Go to cordova project directory and run <br/>
-   ```
-      cordova platform add ios --save
-      cordova platform add android --save
+    ```
+    cordova platform add ios --save
+    cordova platform add android --save
     ```
 
 10. Open `www` folder from cordova project and delete all files. <br/>
