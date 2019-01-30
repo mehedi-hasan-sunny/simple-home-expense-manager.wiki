@@ -52,8 +52,9 @@
      Then run `npm run build` <br/> 
 11.  Add the line to the `index.html` file:
 
-    
+    ```
       <script type="text/javascript" src="cordova.js"></script>
+    ```
     
 12. Now connect your phone and run
    ```
