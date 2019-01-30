@@ -28,7 +28,8 @@
    `cordova create ionic-vue-cordova`
 
 9. Go to cordova project directory and run <br/>
-   ```cordova platform add ios --save
+   ```
+      cordova platform add ios --save
       cordova platform add android --save
     ```
 
